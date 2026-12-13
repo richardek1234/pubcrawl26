@@ -24,10 +24,12 @@ TEAM TASKS
 [+2 b.]  Lipstick stamp
         A person puts on lipstick and leaves a lip print on a team member.
 [+2 b.]  Maslo
+[+2 b.]  Share your most embarrassing story
 [+5 b.]  Bra swap
         Take off your bra and have a teammate wear it for the whole time in that pub.
 [+5 b.]  Tied shoes
         Tie a teammate's shoelaces together. They walk like that to the next stop.
+[+5 b.]  Bite someone from the other team when meeting in the city
 [+10 b.]  Piggyback ride
         Carry a teammate on your back all the way from one pub to the next.
 [+10 b.]  "Steal" a member from another team
@@ -42,11 +44,13 @@ PUB TASKS
 [+2 b.]  Kiss a toilet seat
 [+2 b.]  BOMBA!
         Scream "BOMBA!!!" at a random moment in a bar – the whole team takes cover under the table.
+[+2 b.]  Fundraise a beer coaster
+[+2 b.]  Play table soccer
 [+5 b.]  Offer to do the dishes instead of paying
         It doesn't have to work, you just have to really try.
 [+5 b.]  Act like a monkey for 5 minutes in a bar
 [+5 b.]  Clothes swap
-        Swap one piece of clothing (T-shirt, socks or pants) with someone of the opposite gender for one whole bar.
+        Swap one piece of clothing (T-shirt, socks or pants) with someone until the end of the pub crawl.
 [+5 b.]  Take something strange from the pub
 [+5 b.]  Be the waiter
         Take an order from another table, then go back to your own table and leave them confused.
@@ -62,6 +66,8 @@ DRINKING TASKS
         Drink a shot of borovička with milk. Points for each person, only the first round counts.
 [+1 b. za každé]  GG Colosseum
         Points for each person, only one round counts.
+[+1 b. za každé (max 8×)]  Whole team orders the same drink
+        Points for each bar.
 [+2 b. za každé (max 8×)]  Order something in every bar
         The whole team orders at least one drink. Points for each bar.
 [+2 b. za každé]  Bevillo a beer
@@ -70,6 +76,9 @@ DRINKING TASKS
 [+2 b.]  Buffalo someone
         Explain the rule if they don't know it. Chugging is mandatory.
 [+2 b.]  The whole team drinks without using hands
+[+2 b.]  Brüderschaft
+        Drink a shot while locking arms with someone.
+        Bonus: with a stranger (+2 b.)
 [+5 b.]  Silent borovička
         Order, pay for and drink a borovička without talking or writing to the bartender – and nobody can order it for you.
 [+5 b.]  Take a body shot
@@ -77,9 +86,11 @@ DRINKING TASKS
 [+5 b.]  Make a mongolka inside a bar and make team member drink it with silent ritual (if no mongolians on team, you have Rici's blessing this time)
 [+5 b.]  Jednoletosomdostalaslinunatequiluazobudilasomsanahanaplazi
 [+5 b.]  Get a free drink from the bartender
+[+5 b.]  Play Thunder
 [+10 b.]  Jekyll & Hyde roulette
         In Jekyll & Hyde, every team member rolls the dice and drinks the drink with that number from the menu (27 drinks).
         V appke je kocka 1–27.
+[+10 b.]  Order "Vražda" at least 3 times in Jekyll
 
 STRANGER TASKS
 --------------
@@ -99,6 +110,7 @@ STRANGER TASKS
 [+5 b.]  Ask a stranger to draw a penis on your forehead
 [+5 b.]  Make a bet with a stranger and win
 [+5 b.]  Talk a stranger into a chugging contest with you
+[+5 b.]  Play table soccer against strangers
 
 DANCING
 -------
@@ -123,6 +135,7 @@ PHOTOS
 [+2 b.]  Group photo with 3 strangers
 [+2 b.]  Group photo with at least one other team
 [+2 b.]  Final photo of everybody left in Collosseum
+[+2 b.]  Sexy photo with someone from the group
 [+5 b.]  Human pyramid
 [+5 b.]  Two strangers kissing you on the cheeks at the same time
 [+10 b.]  Photo with a midget
@@ -141,6 +154,7 @@ OTHER TASKS
 [+5 b.]  No jacket
         Walk from one bar to the next without a jacket – just a T-shirt on top.
 [+5 b.]  Kiss someone of the same sex
+[+5 b.]  Put an ice cube in your underwear and don't take it out
 [+50 b.]  Ask someone for a blowjob or a head
         Only counts if you actually get it. Couples not allowed.
 

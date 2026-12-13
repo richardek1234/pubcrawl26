@@ -22,9 +22,11 @@
         <form id="login-form" class="stack" autocomplete="off">
           <label for="password" class="sr-only">Heslo teamu</label>
           <input id="password" class="input" type="password" placeholder="Heslo teamu" autocomplete="off" required autocapitalize="off" spellcheck="false" />
+          <label class="show-password"><input type="checkbox" id="password-toggle" onchange="document.getElementById('password').type = this.checked ? 'text' : 'password'" /> Zobraziť heslo</label>
           <button type="submit" class="btn btn-primary">Pokračovať</button>
           <p id="login-error" class="error" role="alert"></p>
         </form>
+        <p class="login-telegram"><a href="https://t.me/+ltMVS_WR18MzZjg0" target="_blank" rel="noopener">Telegram channel</a></p>
       </section>
 
       <!-- načítanie dát teamu -->
