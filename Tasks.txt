@@ -1,0 +1,153 @@
+BEST Winter Pubcrawl 2026 – zoznam úloh
+========================================
+
+Prehľad úloh pre organizátorov. Appka ich NEČÍTA z tohto súboru – zdrojom je
+data/config.js (pole tasks). Keď meníš úlohu, zmeň ju v configu a tento súbor
+len aktualizuj, aby sedel.
+
+Typy úloh:
+  b.             – jednorazová úloha (v appke checkbox)
+  b. za každé    – opakovateľná úloha (v appke počítadlo), prípadne s maximom
+  Bonus          – extra body navyše k úlohe (v appke samostatné tlačidlo)
+  Penalties      – záporné body, odpočítajú sa od skóre
+
+V rámci sekcie sú úlohy zoradené od najmenej po najviac bodov
+(tresty od najmenšieho po najväčší).
+
+
+TEAM TASKS
+----------
+[+2 b.]  Choose your team name and team leader
+[+2 b.]  Slap circle
+        Stand in a circle. Before drinking your shot, slap the player on your right. Go around the whole team.
+[+2 b.]  Pull down a teammate's pants when they least expect it
+[+2 b.]  Lipstick stamp
+        A person puts on lipstick and leaves a lip print on a team member.
+[+2 b.]  Maslo
+[+5 b.]  Bra swap
+        Take off your bra and have a teammate wear it for the whole time in that pub.
+[+5 b.]  Tied shoes
+        Tie a teammate's shoelaces together. They walk like that to the next stop.
+[+10 b.]  Piggyback ride
+        Carry a teammate on your back all the way from one pub to the next.
+[+10 b.]  "Steal" a member from another team
+        They must join willingly, not by force.
+[+20 b.]  Get your team leader WASTED
+
+PUB TASKS
+---------
+[+1 b. za každé]  Clothes inside out
+        Wear all your clothes (except underwear) inside out for the whole stay in one bar. Points for each person.
+[+2 b.]  Use the wrong bathroom in a pub
+[+2 b.]  Kiss a toilet seat
+[+2 b.]  BOMBA!
+        Scream "BOMBA!!!" at a random moment in a bar – the whole team takes cover under the table.
+[+5 b.]  Offer to do the dishes instead of paying
+        It doesn't have to work, you just have to really try.
+[+5 b.]  Act like a monkey for 5 minutes in a bar
+[+5 b.]  Clothes swap
+        Swap one piece of clothing (T-shirt, socks or pants) with someone of the opposite gender for one whole bar.
+[+5 b.]  Take something strange from the pub
+[+5 b.]  Be the waiter
+        Take an order from another table, then go back to your own table and leave them confused.
+[+5 b.]  Water for my dog
+        Ask the bartender: "Can I have some water for my dog?" Then call a teammate like a dog, let them drink it, say thank you and leave.
+[+5 b.]  Fake break-up
+        Act out a realistic break-up and make a big scene about it while leaving the bar.
+[+10 b.]  Get the bartender's or waitress's phone number
+
+DRINKING TASKS
+--------------
+[+1 b. za každé]  Borovička with milk
+        Drink a shot of borovička with milk. Points for each person, only the first round counts.
+[+1 b. za každé]  GG Colosseum
+        Points for each person, only one round counts.
+[+2 b. za každé (max 8×)]  Order something in every bar
+        The whole team orders at least one drink. Points for each bar.
+[+2 b. za každé]  Bevillo a beer
+        Points for each beer.
+[+2 b.]  Drink a beer through a straw
+[+2 b.]  Buffalo someone
+        Explain the rule if they don't know it. Chugging is mandatory.
+[+2 b.]  The whole team drinks without using hands
+[+5 b.]  Silent borovička
+        Order, pay for and drink a borovička without talking or writing to the bartender – and nobody can order it for you.
+[+5 b.]  Take a body shot
+        Drink it from someone's belly button.
+[+5 b.]  Make a mongolka inside a bar and make team member drink it with silent ritual (if no mongolians on team, you have Rici's blessing this time)
+[+5 b.]  Jednoletosomdostalaslinunatequiluazobudilasomsanahanaplazi
+[+5 b.]  Get a free drink from the bartender
+[+10 b.]  Jekyll & Hyde roulette
+        In Jekyll & Hyde, every team member rolls the dice and drinks the drink with that number from the menu (27 drinks).
+        V appke je kocka 1–27.
+
+STRANGER TASKS
+--------------
+[+1 b. za každé (max 5×)]  Pick-up lines
+        Try a pick-up line on a stranger and have them rate it. Points for each stranger.
+[+2 b.]  Lost tourist
+        Pretend to be a tourist (speak English), ask a stranger for directions, then walk the opposite way.
+[+2 b.]  Meow ambush
+        Stand completely still when someone walks towards you and start meowing as they pass.
+[+2 b.]  Kiss someone's bald head
+        Bonus: it was Andrii (+1 b.)
+[+2 b.]  The endless magic trick
+        Show a stranger a magic trick that never ends – keep their attention as long as you can, but never finish it.
+[+5 b.]  Get a condom from a stranger
+[+5 b.]  Do a pub crawl task together with a stranger
+        Ask a random person to join you in any task from this list.
+[+5 b.]  Ask a stranger to draw a penis on your forehead
+[+5 b.]  Make a bet with a stranger and win
+[+5 b.]  Talk a stranger into a chugging contest with you
+
+DANCING
+-------
+[+1 b. za každé (max 5×)]  Try to teach random people to dance THE Košický Car Dance
+        Points for each stranger.
+[+5 b.]  Sensual pole dance on a street lamp
+[+5 b.]  Dance THE Košický Car Dance with another team
+        Both teams get the points.
+[+20 b.]  Danse du Limousin
+        Only one person required.
+
+PHOTOS
+------
+[+1 b. za každé]  Secret selfie with a bartender
+        Without them noticing. Points for each bartender.
+[+2 b.]  Hand chair
+        Make a chair out of your hands for the team leader to sit on.
+[+2 b.]  Selfie with drunk people
+        They can't be pub crawl participants.
+[+2 b.]  Team reflection
+        Photo of the whole team's reflection in something other than a mirror or a window.
+[+2 b.]  Group photo with 3 strangers
+[+2 b.]  Group photo with at least one other team
+[+2 b.]  Final photo of everybody left in Collosseum
+[+5 b.]  Human pyramid
+[+5 b.]  Two strangers kissing you on the cheeks at the same time
+[+10 b.]  Photo with a midget
+[+10 b.]  Photo with a prostitute
+
+OTHER TASKS
+-----------
+[+2 b.]  Everywhere we gooo
+[+2 b.]  Get some food
+[+2 b.]  Burping contest
+[+2 b.]  Why do you have your pants on
+[+2 b.]  Do a cartwheel
+[+2 b.]  Condom hat
+        Blow up a condom and put it on your head.
+[+5 b.]  Walk for a minute with your tongue out
+[+5 b.]  No jacket
+        Walk from one bar to the next without a jacket – just a T-shirt on top.
+[+5 b.]  Kiss someone of the same sex
+[+50 b.]  Ask someone for a blowjob or a head
+        Only counts if you actually get it. Couples not allowed.
+
+PENALTIES
+---------
+[-10 b. za každé]  Vomit
+[-10 b. za každé]  Lose a teammate
+[-20 b. za každé]  Skip a pub
+[-50 b. za každé]  Shit your pants
+[-100 b. za každé]  Get arrested

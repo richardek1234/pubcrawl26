@@ -1,0 +1,40 @@
+rules_version = '2';
+
+// Pravidlá pre Firestore – skopíruj do Firebase konzoly (Firestore → Rules → Publish).
+//
+// Dáta teamu sú v dokumente events/{eventId}/progress/{key}, kde key je
+// SHA-256 z hesla teamu (iný ako hash v data/config.js). Kto nepozná heslo,
+// nepozná ani key, a výpis kolekcie (list) je zakázaný, takže sa nedá
+// dostať k cudziemu teamu ani ho prepísať.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /events/{eventId}/progress/{key} {
+      allow get: if key.size() == 64;
+      allow create, update: if key.size() == 64 && validTeamDoc(request.resource.data);
+      allow list, delete: if false;
+    }
+
+    // verejné body teamov (len meno a súčet) – čítať môže každý
+    match /events/{eventId}/scores/{teamId} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['name', 'score', 'updatedAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 40
+        && request.resource.data.score is int
+        && request.resource.data.score >= 0 && request.resource.data.score <= 100000;
+      allow delete: if false;
+    }
+
+    // reset kód – čítať môže každý, zapisuje len tools/reset_event.py (admin kľúč)
+    match /meta/reset {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    function validTeamDoc(d) {
+      return d.keys().hasOnly(['teamId', 'counts', 'teamName', 'updatedAt'])
+        && (!('counts' in d) || d.counts is map)
+        && (!('teamName' in d) || (d.teamName is string && d.teamName.size() >= 1 && d.teamName.size() <= 40));
+    }
+  }
+}

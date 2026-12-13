@@ -1,0 +1,7 @@
+# Admin kľúč k Firebase – NIKDY necommitovať
+tools/service-account*.json
+*-firebase-adminsdk-*.json
+
+__pycache__/
+.DS_Store
+Thumbs.db

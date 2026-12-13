@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Generátor hashov hesiel – Pubcrawl</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #140b06; color: #f6ead8; max-width: 640px; margin: 40px auto; padding: 0 16px; }
+    h1 { color: #f5a623; }
+    input, button { font: inherit; padding: 10px 14px; border-radius: 10px; border: 1px solid #5a3a1c; }
+    input { background: #000a; color: inherit; width: 100%; box-sizing: border-box; margin-bottom: 8px; }
+    button { background: #f5a623; color: #2b1406; font-weight: 700; cursor: pointer; border: 0; }
+    pre { background: #000a; padding: 14px; border-radius: 10px; white-space: pre-wrap; word-break: break-all; }
+    p { color: #b9a58c; }
+  </style>
+</head>
+<body>
+  <h1>🔑 Generátor hashov</h1>
+  <p>Pomôcka pre organizátorov. Zadaj ID teamu, názov a heslo – vygeneruje sa riadok, ktorý vložíš do <code>data/config.js</code> do poľa <code>teams</code>. Heslo nie je citlivé na veľkosť písmen ani medzery na okrajoch.</p>
+
+  <input id="id" placeholder="ID teamu (napr. team-1)" />
+  <input id="name" placeholder="Názov teamu (napr. Team Chmeľ)" />
+  <input id="pw" placeholder="Heslo" />
+  <button id="go">Vygenerovať</button>
+
+  <pre id="out">…</pre>
+
+  <script src="../js/hash.js"></script>
+  <script>
+    document.getElementById("go").addEventListener("click", async () => {
+      const id = document.getElementById("id").value.trim() || "team-x";
+      const name = document.getElementById("name").value.trim() || "Team X";
+      const pw = document.getElementById("pw").value;
+      if (!pw.trim()) return;
+      const hash = await hashPassword(pw);
+      document.getElementById("out").textContent =
+        `{\n  id: ${JSON.stringify(id)},\n  name: ${JSON.stringify(name)},\n  passwordHash: "${hash}",\n},`;
+    });
+  </script>
+</body>
+</html>
