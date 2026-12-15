@@ -120,8 +120,8 @@ window.PUBCRAWL = {
     { id: "jedno-leto", section: "Drinking tasks", title: "Jednoletosomdostalaslinunatequiluazobudilasomsanahanaplazi", points: 5, type: "once" },
     { id: "free-drink", section: "Drinking tasks", title: "Get a free drink from the bartender", points: 5, type: "once" },
     { id: "thunder", section: "Drinking tasks", title: "Play Thunder", points: 5, type: "once" },
-    { id: "jekyll-roulette", section: "Drinking tasks", title: "Jekyll & Hyde roulette", description: "In Jekyll & Hyde, every team member rolls the dice and drinks the drink with that number from the menu (27 drinks).", points: 10, type: "once", dice: 27 },
-    { id: "vrazda", section: "Drinking tasks", title: "Order \"Vražda\" at least 3 times in Jekyll", points: 10, type: "once" },
+    { id: "jekyll-roulette", section: "Drinking tasks", title: "Jekyll & Hyde roulette", description: "In Jekyll & Hyde, every team member rolls the dice and drinks the drink with that number from the menu (27 drinks).", points: 5, type: "repeat", dice: 27 },
+    { id: "vrazda", section: "Drinking tasks", title: "Order \"Vražda\" at least 3 times in Jekyll", description: "Counts for the whole team – you can split them between teammates, one person doesn't have to order all three.", points: 10, type: "once" },
     // ---------- Stranger tasks ----------
     { id: "pickup-lines", section: "Stranger tasks", title: "Pick-up lines", description: "Try a pick-up line on a stranger and have them rate it. Points for each stranger.", points: 1, type: "repeat", max: 5 },
     { id: "lost-tourist", section: "Stranger tasks", title: "Lost tourist", description: "Pretend to be a tourist (speak English), ask a stranger for directions, then walk the opposite way.", points: 2, type: "once" },
@@ -163,6 +163,7 @@ window.PUBCRAWL = {
     { id: "no-jacket", section: "Other tasks", title: "No jacket", description: "Walk from one bar to the next without a jacket – just a T-shirt on top.", points: 5, type: "once" },
     { id: "same-sex-kiss", section: "Other tasks", title: "Kiss someone of the same sex", points: 5, type: "once" },
     { id: "ice-cube", section: "Other tasks", title: "Put an ice cube in your underwear and don't take it out", points: 5, type: "once" },
+    { id: "nobody-else", section: "Other tasks", title: "Do something nobody else would do", points: 20, type: "once" },
     { id: "blowjob", section: "Other tasks", title: "Ask someone for a blowjob or a head", description: "Only counts if you actually get it. Couples not allowed.", points: 50, type: "once" },
     // ---------- Penalties ----------
     { id: "vomit", section: "Penalties", title: "Vomit", points: -10, type: "repeat" },

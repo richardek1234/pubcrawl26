@@ -87,10 +87,11 @@ DRINKING TASKS
 [+5 b.]  Jednoletosomdostalaslinunatequiluazobudilasomsanahanaplazi
 [+5 b.]  Get a free drink from the bartender
 [+5 b.]  Play Thunder
-[+10 b.]  Jekyll & Hyde roulette
+[+5 b. za každé]  Jekyll & Hyde roulette
         In Jekyll & Hyde, every team member rolls the dice and drinks the drink with that number from the menu (27 drinks).
         V appke je kocka 1–27.
 [+10 b.]  Order "Vražda" at least 3 times in Jekyll
+        Counts for the whole team – you can split them between teammates, one person doesn't have to order all three.
 
 STRANGER TASKS
 --------------
@@ -155,6 +156,7 @@ OTHER TASKS
         Walk from one bar to the next without a jacket – just a T-shirt on top.
 [+5 b.]  Kiss someone of the same sex
 [+5 b.]  Put an ice cube in your underwear and don't take it out
+[+20 b.]  Do something nobody else would do
 [+50 b.]  Ask someone for a blowjob or a head
         Only counts if you actually get it. Couples not allowed.
 
